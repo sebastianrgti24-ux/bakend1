@@ -1,0 +1,14 @@
+<%- include('templates/header.ejs', {titulo:'Editar contacto'}) %>
+<form action="/editar/contacto/<%= contacto.id %>" method="POST">
+  <input type="hidden" name="id" value="<%= contacto.id %>">
+  <div class="form-group">
+    <label>Nombre</label>
+    <input class="form-control" type="text" name="nombre" 
+           placeholder="Nombre" value="<%= contacto.nombre %>">
+  </div>
+  <label>Edad</label>
+  <input class="form-control mb-3" type="text" name="edad" 
+         placeholder="Edad" value="<%= contacto.edad %>">
+  <button type="submit" class="btn btn-primary">Editar contacto</button>
+</form>
+<%- include('templates/footer.ejs') %>
